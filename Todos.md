@@ -16,6 +16,7 @@
 - [ ] Enemy AI recipe
 - [ ] Enemy anger display
 - [ ] Backdrop
+- [ ] Logo (Isa)
 
 ## Stretch goals
 
