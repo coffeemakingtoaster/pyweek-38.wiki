@@ -17,6 +17,10 @@
 - [ ] Enemy anger display
 - [ ] Backdrop
 - [ ] Logo (Isa)
+- [ ] Backfaces Metal Storage
+- [ ] ice cubes
+- [ ] 
+
 
 ## Stretch goals
 
