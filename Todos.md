@@ -21,6 +21,7 @@
 - [x] Suspicion Mechanic --> Ben
 - [x] oven reexportieren --> Ben +  Max
 - [x] Kartoffeln export -- Ben
+- [ ] Game over Mechanics --> Ben
 
 ## Stretch goals
 
