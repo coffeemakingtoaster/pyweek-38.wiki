@@ -4,20 +4,20 @@
 
 - [x] Hand-in station + server
 - [x] A timer for cooking stations (Oven, Fryer, Cutting board etc.)
-- [ ] Recipes on the Pause screen --> Freezy
+- [x] Recipes on the Pause screen --> Freezy
 - [x] Top bar displaying the required dish 
-- [ ] Controls overview --> Freezy
-- [ ] Sounds --> Alle
+- [x] Controls overview --> Freezy
+- [x] Sounds --> Alle
 - [x] Music 2
 - [x] Sneak mode
 - [x] Sneak Timers --> Ben
 - [x] Score system (some sort of game incentive)
 - [x] Enemy models
 - [x] Enemy AI recipe
-- [ ] Enemy anger display --> Ben
+- [x] Enemy anger display --> Ben
 - [x] Backdrop --> Ben
-- [ ] Logo einbinden -- Isa + Freezy
-- [ ] ice cubes --> Ben
+- [x] Logo einbinden -- Isa + Freezy
+- [x] ice cubes --> Ben
 - [x] Suspicion Mechanic --> Ben
 - [x] oven reexportieren --> Ben +  Max
 - [x] Kartoffeln export -- Ben
