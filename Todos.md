@@ -17,9 +17,9 @@
 - [ ] Enemy anger display --> Ben
 - [ ] Backdrop --> Ben
 - [ ] Logo einbinden -- Isa + Freezy
-- [ ] Backfaces Metal Storage -->
-- [ ] ice cubes -->
-- [ ] Suspicion Mechanic -->
+- [ ] Backfaces Metal Storage --> Ben
+- [ ] ice cubes --> Ben
+- [ ] Suspicion Mechanic --> Ben
 - [ ] oven reexportieren --> Ben +  Max
 - [ ] Kartoffeln export -- Ben
 
