@@ -3,29 +3,30 @@
 ## Needed
 
 - [x] Hand-in station + server
-- [ ] (low prio)A bubble displaying items currently in container / A warning if the ice cream machine already has Ice in it, and player is attempting to add more 
 - [x] A timer for cooking stations (Oven, Fryer, Cutting board etc.)
-- [ ] Recipes on the Pause screen
+- [ ] Recipes on the Pause screen --> Freezy
 - [x] Top bar displaying the required dish 
-- [ ] Top bar images
-- [ ] Controls overview
-- [ ] Sounds
+- [ ] Controls overview --> Freezy
+- [ ] Sounds --> Alle
 - [x] Music 2
 - [x] Sneak mode
-- [ ] Sneak Timers
+- [ ] Sneak Timers --> Ben
 - [x] Score system (some sort of game incentive)
 - [x] Enemy models
-- [ ] Enemy AI recipe
-- [ ] Enemy anger display
-- [ ] Backdrop
-- [ ] Logo einbinden
-- [ ] Backfaces Metal Storage
-- [ ] ice cubes
-- [ ] Suspicion Mechanic
-
+- [x] Enemy AI recipe
+- [ ] Enemy anger display --> Ben
+- [ ] Backdrop --> Ben
+- [ ] Logo einbinden -- Isa + Freezy
+- [ ] Backfaces Metal Storage -->
+- [ ] ice cubes -->
+- [ ] Suspicion Mechanic -->
+- [ ] oven reexportieren --> Ben +  Max
+- [ ] Kartoffeln export -- Ben
 
 ## Stretch goals
 
-- [ ] Enemy AI advancements 
+- [ ] Enemy AI advancements --> Max
+- [ ] Top bar images --> Isa
 - [ ] Tutorial 
 - [ ] Visible order timer
+- [ ] (low prio)A bubble displaying items currently in container / A warning if the ice cream machine already has Ice in it, and player is attempting to add more 
