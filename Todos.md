@@ -2,15 +2,17 @@
 
 ## Needed
 
-- [ ] Hand-in station + server
-- [ ] A bubble displaying items currently in container / A warning if the ice cream machine already has Ice in it, and player is attempting to add more 
+- [x] Hand-in station + server
+- [ ] (low prio)A bubble displaying items currently in container / A warning if the ice cream machine already has Ice in it, and player is attempting to add more 
 - [x] A timer for cooking stations (Oven, Fryer, Cutting board etc.)
 - [ ] Recipes on the Pause screen
-- [ ] Top bar displaying the required dish 
+- [x] Top bar displaying the required dish 
+- [ ] Top bar images
 - [ ] Controls overview
 - [ ] Sounds
 - [x] Music 2
-- [ ] Sneak mode
+- [x] Sneak mode
+- [ ] Sneak Timers
 - [x] Score system (some sort of game incentive)
 - [x] Enemy models
 - [ ] Enemy AI recipe
@@ -19,6 +21,7 @@
 - [ ] Logo einbinden
 - [ ] Backfaces Metal Storage
 - [ ] ice cubes
+- [ ] Suspicion Mechanic
 
 
 ## Stretch goals
