@@ -17,7 +17,6 @@
 - [ ] Enemy anger display --> Ben
 - [ ] Backdrop --> Ben
 - [ ] Logo einbinden -- Isa + Freezy
-- [ ] Backfaces Metal Storage --> Ben
 - [ ] ice cubes --> Ben
 - [ ] Suspicion Mechanic --> Ben
 - [x] oven reexportieren --> Ben +  Max
@@ -25,6 +24,7 @@
 
 ## Stretch goals
 
+- [ ] Backfaces Metal Storage --> Ben
 - [ ] Enemy AI advancements --> Max
 - [ ] Top bar images --> Isa
 - [ ] Tutorial 
