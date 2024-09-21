@@ -20,8 +20,8 @@
 - [ ] Backfaces Metal Storage --> Ben
 - [ ] ice cubes --> Ben
 - [ ] Suspicion Mechanic --> Ben
-- [ ] oven reexportieren --> Ben +  Max
-- [ ] Kartoffeln export -- Ben
+- [x] oven reexportieren --> Ben +  Max
+- [x] Kartoffeln export -- Ben
 
 ## Stretch goals
 
